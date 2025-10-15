@@ -22,7 +22,7 @@ on:
 
 env:
   REGISTRY: ghcr.io
-  IMAGE_REPO: raids-lab/storage-server
+  IMAGE_REPO: poptree/storage-server
   GOLANGCI_LINT_VERSION: v1.61.0
 
 
